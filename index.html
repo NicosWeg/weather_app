@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather_App</title>
+    <script src="index.js" defer></script>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!-- Google Fonts - Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <i class="fa-solid fa-cloud icon" style="color: white;"></i>
+    <header>
+        <div class="searchBtn">
+            <input type="text" placeholder="Search a city" class="search-input">
+            <button class="icon-button"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+
+    </header>
+    <main>
+        <div class="desc">
+            
+        </div>
+        <div class="location">
+            
+        </div>
+        <div class="temp">
+            <div class="temp-num">
+            
+            </div>
+            <!-- New: Container for temperature units toggle -->
+            <div class="temp-units-toggle">
+                <span id="celsius-unit" class="temp-unit hidden">°C</span>
+                <span id="fahrenheit-unit" class="temp-unit hidden">°F</span> <!-- Hidden by default -->
+            </div>
+            <div class="other">
+                <ul>
+                    <li><span class="flnum"></span></li>
+                    <li><span class="snum"></span></li>
+                    <li> <span class="hnum"></span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="real-time">
+            <span class="clock"></span>
+        </div>
+    </main>
+</body>
+
+</html>
